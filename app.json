@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "VibePlayer",
+    "slug": "vibeplayer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0d0d14",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0d0d14"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0d0d14"
+      },
+      "package": "com.vibeplayer.app",
+      "permissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_AUDIO",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.ACCESS_MEDIA_LOCATION",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow VibePlayer to access your media library.",
+          "savePhotosPermission": "Allow VibePlayer to save media.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#a78bfa"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ea00c047-af1b-40ae-8bb6-865f02991380"
+      }
+    }
+  }
+}
